@@ -38,7 +38,7 @@ The selected random forest recovered 191 of 250 positive labels on 629 held-out 
 Install Git, Make and [uv](https://docs.astral.sh/uv/). In Bash from the parent directory for your checkout, run the following.
 
 ```bash
-git clone --branch dev https://github.com/dimitris-anastasiou/drug-target-binding-affinity-prediction.git
+git clone https://github.com/dimitris-anastasiou/drug-target-binding-affinity-prediction.git
 cd drug-target-binding-affinity-prediction
 make install
 ```
