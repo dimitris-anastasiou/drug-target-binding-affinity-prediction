@@ -1,0 +1,15 @@
+# single-quoted strings, double-quoted docstrings, 120-column lines.
+line-length = 120
+indent-width = 4
+
+[format]
+quote-style = "single"
+docstring-code-format = false
+
+[lint]
+extend-select = ["Q"]
+
+[lint.flake8-quotes]
+inline-quotes = "single"
+multiline-quotes = "double"
+docstring-quotes = "double"
