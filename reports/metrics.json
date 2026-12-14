@@ -1,0 +1,206 @@
+{
+  "train_rows": 3125,
+  "test_rows": 629,
+  "test_positive": 250,
+  "train_scaffolds": 1173,
+  "test_scaffolds": 305,
+  "selected": "Random forest",
+  "models": {
+    "Prior": {
+      "confusion": [
+        [
+          379,
+          0
+        ],
+        [
+          250,
+          0
+        ]
+      ],
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "accuracy": 0.6025437201907791,
+      "balanced_accuracy": 0.5,
+      "mcc": 0.0,
+      "roc_auc": 0.5,
+      "average_precision": 0.397456279809221
+    },
+    "Logistic regression": {
+      "confusion": [
+        [
+          331,
+          48
+        ],
+        [
+          62,
+          188
+        ]
+      ],
+      "precision": 0.7966101694915254,
+      "recall": 0.752,
+      "f1": 0.7736625514403292,
+      "accuracy": 0.8251192368839427,
+      "balanced_accuracy": 0.8126754617414248,
+      "mcc": 0.6320641061372722,
+      "roc_auc": 0.8959261213720316,
+      "average_precision": 0.8631913073705155,
+      "validation_ap": 0.768110461796804,
+      "parameters": {
+        "C": 0.1
+      }
+    },
+    "Decision tree": {
+      "confusion": [
+        [
+          323,
+          56
+        ],
+        [
+          82,
+          168
+        ]
+      ],
+      "precision": 0.75,
+      "recall": 0.672,
+      "f1": 0.7088607594936709,
+      "accuracy": 0.78060413354531,
+      "balanced_accuracy": 0.7621213720316623,
+      "mcc": 0.535760284741485,
+      "roc_auc": 0.8364168865435356,
+      "average_precision": 0.7665565994353382,
+      "validation_ap": 0.7067539654356687,
+      "parameters": {
+        "min_samples_leaf": 10
+      }
+    },
+    "Random forest": {
+      "confusion": [
+        [
+          340,
+          39
+        ],
+        [
+          59,
+          191
+        ]
+      ],
+      "precision": 0.8304347826086956,
+      "recall": 0.764,
+      "f1": 0.7958333333333333,
+      "accuracy": 0.8441971383147854,
+      "balanced_accuracy": 0.8305488126649077,
+      "mcc": 0.6717456157739972,
+      "roc_auc": 0.9225910290237468,
+      "average_precision": 0.8992030274144447,
+      "validation_ap": 0.817839472326785,
+      "parameters": {
+        "min_samples_leaf": 1
+      }
+    },
+    "KNN": {
+      "confusion": [
+        [
+          325,
+          54
+        ],
+        [
+          60,
+          190
+        ]
+      ],
+      "precision": 0.7786885245901639,
+      "recall": 0.76,
+      "f1": 0.7692307692307693,
+      "accuracy": 0.8187599364069952,
+      "balanced_accuracy": 0.8087598944591029,
+      "mcc": 0.6201763645261951,
+      "roc_auc": 0.8887493403693931,
+      "average_precision": 0.8412386983538226,
+      "validation_ap": 0.776129944310588,
+      "parameters": {
+        "n_neighbors": 5
+      }
+    },
+    "Soft voting": {
+      "confusion": [
+        [
+          332,
+          47
+        ],
+        [
+          61,
+          189
+        ]
+      ],
+      "precision": 0.8008474576271186,
+      "recall": 0.756,
+      "f1": 0.7777777777777778,
+      "accuracy": 0.8282988871224165,
+      "balanced_accuracy": 0.8159947229551452,
+      "mcc": 0.6387738935328089,
+      "roc_auc": 0.9026068601583114,
+      "average_precision": 0.8792962394408149,
+      "validation_ap": 0.7911935189159173,
+      "parameters": {}
+    }
+  },
+  "by_flag": {
+    "0": {
+      "rows": 346,
+      "positive": 146,
+      "metrics": {
+        "confusion": [
+          [
+            193,
+            7
+          ],
+          [
+            20,
+            126
+          ]
+        ],
+        "precision": 0.9473684210526315,
+        "recall": 0.863013698630137,
+        "f1": 0.9032258064516129,
+        "accuracy": 0.9219653179190751,
+        "balanced_accuracy": 0.9140068493150685,
+        "mcc": 0.840646337737572,
+        "roc_auc": 0.9778253424657535,
+        "average_precision": 0.9751336920389619
+      }
+    },
+    "1": {
+      "rows": 283,
+      "positive": 104,
+      "metrics": {
+        "confusion": [
+          [
+            147,
+            32
+          ],
+          [
+            39,
+            65
+          ]
+        ],
+        "precision": 0.6701030927835051,
+        "recall": 0.625,
+        "f1": 0.6467661691542289,
+        "accuracy": 0.7491166077738516,
+        "balanced_accuracy": 0.7231145251396648,
+        "mcc": 0.4532717848910239,
+        "roc_auc": 0.8196712505371724,
+        "average_precision": 0.7426229090978155
+      }
+    }
+  },
+  "audit": {
+    "rows": 3754,
+    "positive": 1367,
+    "flagged": 1838,
+    "documented_mismatches": 552,
+    "observed_mismatches": 0,
+    "multiple_fragments": 12
+  }
+}
